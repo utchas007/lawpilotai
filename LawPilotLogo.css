@@ -1,0 +1,89 @@
+.lp-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lp-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.lp-shield-image {
+  width: 72px;
+  height: 72px;
+  object-fit: contain;
+  display: block;
+}
+
+.lp-wordmark-image {
+  width: 205px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.lp-lockup.compact .lp-shield-image {
+  width: 58px;
+  height: 58px;
+}
+
+.lp-lockup.compact .lp-wordmark-image {
+  width: 165px;
+}
+
+:root[data-theme="dark"] .lp-wordmark-image {
+  filter: brightness(0) invert(1) contrast(1.14) drop-shadow(0 1px 0 rgba(255, 255, 255, .16)) drop-shadow(0 6px 14px rgba(9, 18, 41, .35));
+}
+
+:root[data-theme="dark"] .lp-shield-image {
+  filter: brightness(0) invert(1) contrast(1.1) drop-shadow(0 1px 0 rgba(255, 255, 255, .16)) drop-shadow(0 6px 14px rgba(9, 18, 41, .35));
+}
+
+.lp-mark {
+  width: 58px;
+  height: 58px;
+  display: block;
+}
+.lp-mark-image {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  display: block;
+}
+.lp-fallback-mark {
+  display: none;
+}
+
+.lp-mark.small {
+  width: 46px;
+  height: 46px;
+}
+.lp-mark-image.small {
+  width: 46px;
+  height: 46px;
+}
+
+.lp-word strong {
+  display: block;
+  line-height: 1;
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.lp-word small {
+  display: block;
+  margin-top: 4px;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+  font-size: 13px;
+  font-weight: 800;
+  opacity: .78;
+}
+
+.lp-logo.compact span {
+  font-weight: 800;
+  font-size: 24px;
+  line-height: 1;
+}

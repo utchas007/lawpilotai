@@ -1,0 +1,31 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (contains secrets)
+.env
+backend/.env
+
+# Database
+backend/lawpilot.db
+
+# Uploaded files
+backend/uploads/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Logs
+dev.log
+backend/uvicorn.*.log
+
+# OS
+.DS_Store
+Thumbs.db
